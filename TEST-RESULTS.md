@@ -50,14 +50,22 @@ https://code.claude.com/docs/en/claude-code-on-the-web. Running locally needs no
 
 ## Setup
 
-Use a **sandbox Outseta account. Never NSA Hawaii's live account** — this creates real
-People, Accounts and Subscriptions.
+Outseta has no sandbox/staging mode — there is only one environment per account, and
+every write against it is real. So "sandbox" here means a **separate, throwaway Outseta
+account** (their free trial signup, unrelated to NSA Hawaii's account), not a feature
+Outseta provides. That keeps the live scenarios against real API behavior while creating
+zero risk to NSA Hawaii's actual members. **Never run this against NSA Hawaii's live
+account** — it creates real People, Accounts and Subscriptions with no undo.
 
-1. In the sandbox, create two **$0** plans: "Test Event A" and "Test Event B". Note each `Uid`.
-2. Settings → Integrations → API Keys → create a key pair.
-3. `cp .env.example .env` and fill in all five values. `.env` is gitignored; keep it that way.
-4. `npm install`
-5. `npm run dev` → http://localhost:4321
+1. Sign up for a new, unrelated Outseta trial account at outseta.com (not NSA Hawaii's).
+2. In that throwaway account, create two **$0** plans: "Test Event A" and "Test Event B". Note each `Uid`.
+3. Settings → Integrations → API Keys → create a key pair.
+4. `cp .env.example .env` and fill in all five values. `.env` is gitignored; keep it that way.
+5. `npm install`
+6. `npm run dev` → http://localhost:4321
+
+When the spike is done, delete the throwaway account (or at minimum its test People/
+Accounts/Subscriptions) rather than leaving it live.
 
 Use an email address whose **inbox you can actually read** — scenario 3 is unanswerable otherwise.
 

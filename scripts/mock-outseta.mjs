@@ -10,7 +10,7 @@
  *
  * It cannot answer the two questions the spike actually exists to answer:
  * whether the real API imposes a login wall, and whether it sends a
- * confirmation email. Those require the live run against a sandbox.
+ * confirmation email. Those require the live run against a real (throwaway) account.
  */
 
 import { createServer } from 'node:http';
