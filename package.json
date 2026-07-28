@@ -1,0 +1,17 @@
+{
+  "name": "nsa-hawaii-outseta-spike",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Throwaway spike: can one Outseta Person hold multiple event Accounts without hitting the sign-up embed's login wall?",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@astrojs/node": "^9.0.0",
+    "astro": "^5.0.0"
+  }
+}
